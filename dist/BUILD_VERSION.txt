@@ -1,0 +1,12 @@
+Version 1.2.0 - Built 2026-11-29T10:58:12.273Z
+Features:
+- Chiptune Library: 848 vintage scene modules (MOD, XM, S3M, IT, SPC) with instant on-demand streaming
+- IndexedDB Virtual Filesystem: Unified tree browser for persistent User Files and read-only Library
+- Impulse Tracker reader: Complete .it / IMPM parser supporting uncompressed, delta, and IT 2.14/2.15 compression
+- SNES SPC reader: Authentic ID666 metadata and BRR ADPCM audio decoding to 16-bit PCM tracker instruments
+- VFS actions: Save to IndexedDB, copy library songs to user disk, rename, delete, and direct export
+- Loop modes: Song, Pattern, Range with transport button, Key L toggle, and Matrix range picker
+- SFXR 8-bit procedural sound synthesizer with Coin, Laser, Explosion, Random presets in Synth Lab
+- Advanced modular drum synthesizer with Tone, SVF Filter, Noise, Transient, and Punch controls
+- Pattern follow playback roll synchronization across sequence boundaries
+- Multi-format playback and round-trip export (.xrns, .mod, .xm, .s3m)

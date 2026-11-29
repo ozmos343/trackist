@@ -1,0 +1,10 @@
+{
+  "name": "renoise-tracker",
+  "version": "1.1.0",
+  "description": "Multi-format tracker with synthesis lab and interop (.xrns, .mod, .xm, .s3m)",
+  "type": "module",
+  "scripts": {
+    "test": "node test/test-roundtrip.js",
+    "build": "node build-dist.js"
+  }
+}
